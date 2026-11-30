@@ -4,7 +4,7 @@
     <h1 class="h3 mb-3">Agendar una cita</h1>
 
     <?php if (!$servicios): ?>
-      <p class="text-muted">No hay servicios disponibles por ahora.</p>
+      <p class="text-muted">No hay servicios disponibles por ahora.</p>  
     <?php else: ?>
     <form method="post" action="index.php?accion=agendar" class="card card-body tarjeta">
       <div class="mb-3">
