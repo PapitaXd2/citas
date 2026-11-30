@@ -10,7 +10,7 @@
         <tr><th>Fecha</th><th>Hora</th><th>Cliente</th><th>Servicio</th><th>Notas</th><th>Estado</th><th><span class="visually-hidden">Acciones</span></th></tr>
       </thead>
       <tbody>
-        <?php foreach ($citas as $cita): ?>
+        <?php foreach ($citas as $cita): ?>  
           <tr>
             <td><?= date('d/m/Y', strtotime($cita['fecha'])) ?></td>
             <td><?= e($cita['hora']) ?></td>
