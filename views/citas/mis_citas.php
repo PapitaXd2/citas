@@ -4,7 +4,7 @@
 <?php if (!$citas): ?>
   <p class="text-muted">Aún no tienes citas. <a href="index.php?accion=agendar">Agenda una</a>.</p>
 <?php else: ?>
-  <div class="table-responsive tarjeta bg-white">
+  <div class="table-responsive tarjeta bg-white">   
     <table class="table align-middle mb-0">
       <thead>
         <tr><th>Fecha</th><th>Hora</th><th>Servicio</th><th>Precio</th><th>Estado</th><th><span class="visually-hidden">Acciones</span></th></tr>
